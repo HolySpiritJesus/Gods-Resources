@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Psalm 23 and The Lord’s Prayer Scripture card, both original photographs, faithful transcription, translation and provenance notes, and public-domain Scripture links.
+
 - Added An Unsinkable Ship? — Titanic Boarding Pass, all four panels transcribed, three original photographs, publisher and author provenance, and historical context.
 
 - Added Spiritual Vision Test tract, eye-chart transcription, readable rendering, Scripture references and both original photographs.
