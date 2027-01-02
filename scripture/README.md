@@ -27,4 +27,11 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 - [I know the plans I have for you — Jeremiah 29:11](jeremiah-29-11-i-know-the-plans/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
 - [As a deer — Psalm 42:1](psalm-42-1-as-a-deer/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
 
+- [The wages of sin — Romans 6:23 (NRSV)](romans-6-23-wages-of-sin/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [Abounding in love — Psalm 103:8](psalm-103-8-abounding-in-love/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [Let the peace of Christ rule in your hearts — Colossians 3:15](colossians-3-15-peace-of-christ/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [The gift of God is eternal life — Romans 6:23 (flower card)](romans-6-23-gift-of-god-flower/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [Jesus is Lord — Romans 10:9](romans-10-9-jesus-is-lord/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [Whoever comes to me — John 6:37](john-6-37-whoever-comes-to-me/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
