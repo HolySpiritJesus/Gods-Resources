@@ -1,0 +1,2 @@
+92b0c297d62bc6f429ba14c2df87f3d42f7706e7d23fb9d88f18d0d0ead4e1f0  photos/outside-spread-original.jpg
+5e4eae19c3c7111ad94f0964e8dfd5905aec0dedefaa5f1404e50231d2f5834d  photos/inside-spread-original.jpg

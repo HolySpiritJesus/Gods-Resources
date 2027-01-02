@@ -34,4 +34,16 @@ Gospel tracts for personal sharing and outreach.
 
 - [The Road of No Return](the-road-of-no-return/README.md) — Good News Publishers 3P01, eight-panel testimony of Diane Patmont with her 1963 letter, historical Armidale book centre stamp and both original photographs. [Attribution and rights](the-road-of-no-return/ATTRIBUTION.md).
 
+- [Heart Trouble And Its Cure](heart-trouble-and-its-cure/README.md) — Evangelical Tract Distributors, source transcription, historical context and original photographs. [Attribution and rights](heart-trouble-and-its-cure/ATTRIBUTION.md).
+
+- [I must tell you this!](i-must-tell-you-this/README.md) — Evangelical Tract Distributors, William MacDonald, source transcription, historical context and original photographs. [Attribution and rights](i-must-tell-you-this/ATTRIBUTION.md).
+
+- [Four things that God wants you to know](four-things-that-god-wants-you-to-know-etd/README.md) — Evangelical Tract Distributors, source transcription, historical context and original photographs. [Attribution and rights](four-things-that-god-wants-you-to-know-etd/ATTRIBUTION.md).
+
+- [have me EXCUSED](have-me-excused/README.md) — Evangelical Tract Distributors, source transcription, historical context and original photographs. [Attribution and rights](have-me-excused/ATTRIBUTION.md).
+
+- [Jehovah’s Witnesses and the Resurrection of Jesus Christ](jehovahs-witnesses-and-the-resurrection-of-jesus-christ/README.md) — American/Canadian Tract Society, Walter R. Martin, 6A140, source transcription, historical context and original photographs. [Attribution and rights](jehovahs-witnesses-and-the-resurrection-of-jesus-christ/ATTRIBUTION.md).
+
+- [Do you believe in the Old Rugged Cross?](do-you-believe-in-the-old-rugged-cross/README.md) — Evangelical Tract Distributors, Raymond Leeson, source transcription, historical context and original photographs. [Attribution and rights](do-you-believe-in-the-old-rugged-cross/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

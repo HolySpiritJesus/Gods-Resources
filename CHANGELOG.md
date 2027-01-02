@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added six separately archived Gospel tracts: Heart Trouble And Its Cure; I must tell you this!; Four things that God wants you to know (ETD edition); have me EXCUSED; Jehovah’s Witnesses and the Resurrection of Jesus Christ (6A140); Do you believe in the Old Rugged Cross? Included 26 panels, 12 original photographs, reading-order transcription and historical provenance.
+
 - Added The Romans map to Heaven (Evangelical Tract Distributors) and The Road of No Return (Good News Publishers 3P01), twelve panels across two separate resources, full transcriptions, historic provenance and four original photographs.
 
 - Added two separate Evangelical Tract Distributors tracts, Road ends at Cemetery (W. E. Belch) and Heaven (uncredited), complete reading-order transcriptions, publisher provenance and all four original photographs.
