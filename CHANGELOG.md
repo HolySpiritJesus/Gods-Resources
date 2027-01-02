@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added What Is Christianity? (Roy B. Zuck, ATS ©2002), full four-panel transcription, original photographs, ISBN and author/publisher provenance.
+
 - Added Forgiveness is Freedom (LTM 70496), full transcription, original photographs, verified 2019 Lauren Dungy source and pastoral context.
 
 - Added A Living Hope (Good News Publishers 6T01), full four-panel transcription, photographer credit, original images, and historical Frenchs Forest distribution provenance.

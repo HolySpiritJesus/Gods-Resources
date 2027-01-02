@@ -20,4 +20,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [Forgiveness is Freedom](forgiveness-is-freedom/README.md) — Lutheran Tract Mission (70496), adapted from Lauren Dungy's 2019 devotional, with full transcription, original photographs and pastoral context. [Attribution and rights](forgiveness-is-freedom/ATTRIBUTION.md).
 
+- [What Is Christianity?](what-is-christianity/README.md) — Dr. Roy B. Zuck, American Tract Society ©2002 (21162), complete transcription, both originals, bibliographic and historical context. [Attribution and rights](what-is-christianity/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
