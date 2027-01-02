@@ -10,4 +10,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [An Unsinkable Ship? — Titanic Boarding Pass](an-unsinkable-ship/README.md) — The Herald of Hope evangelistic tract attributed to Vince Wall, with all three original photographs and historical context. [Attribution and rights](an-unsinkable-ship/ATTRIBUTION.md).
 
+- [You Must! Investigate This](you-must-investigate-this/README.md) — detective-themed six-panel Gospel tract adapted from William MacDonald, with full transcription, original photographs and provenance. [Attribution and rights](you-must-investigate-this/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
