@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Facing Life's Fears (©1987, A37) tract, faithful transcription, provenance, three original photographs and historical health-context note.
+
 - Added A Woman of God! (LTM 70189) tract, full reading-order transcription, publisher and photographer attribution, and three original photographs.
 
 - Added Galatians 5:13 Scripture text card, full source transcription, attribution and original front and back photographs.

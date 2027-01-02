@@ -1,0 +1,3 @@
+b00c14fda2b346d1f56547b5cd0ee99703567d6b02741b075cc227bf343c0092  photos/front-cover-original.jpg
+de7e0b3681558cbd639b19ccd721fe6d66d126823414dfd49a21aae3e50ef236  photos/back-cover-original.jpg
+a2d71e3b1f4bd2b287c38b41fdff81b64f956739eabccaed99031f4f899b7314  photos/inside-spread-original.jpg
