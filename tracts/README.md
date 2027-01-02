@@ -66,4 +66,7 @@ Gospel tracts for personal sharing and outreach.
 
 - [Why Bother With Jesus?](why-bother-with-jesus/README.md) — LTM Mission-Edge tract, matching design independently documented in 2023; four panels, original photographs and historical provenance.
 
+- [Did Jesus Exist?](did-jesus-exist/README.md) — LTM Mission-Edge 70622; eight pages, source transcription, original photographs and independent historical context.
+- [My Best Friend’s Sister Died Last Week](my-best-friends-sister-died-last-week/README.md) — LTM Mission-Edge 70623; eight pages, grief and Jesus' compassion, original photographs and pastoral context.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

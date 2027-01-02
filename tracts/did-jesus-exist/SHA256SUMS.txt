@@ -1,0 +1,4 @@
+540aa94a24eb7323d516a9fb7fac7c496d5789de4cbbcb2ae9bd2a030ffea5ee  photos/outside-cover-original.jpg
+004d9b235a3fb1b1bc33249599ef66a40cc5c179f804c70417989b16043d9bc2  photos/pages-2-3-original.jpg
+479a5418b6b707815454d3578e1943bd3a050c5ce69c216e7d94a13aa2f39fe5  photos/pages-4-5-original.jpg
+ed8db0a59e5f6939feb08934dec41c16c56b9aa21ce679e2a5b35f64034390fe  photos/pages-6-7-original.jpg
