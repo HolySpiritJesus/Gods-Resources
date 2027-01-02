@@ -12,4 +12,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [You Must! Investigate This](you-must-investigate-this/README.md) — detective-themed six-panel Gospel tract adapted from William MacDonald, with full transcription, original photographs and provenance. [Attribution and rights](you-must-investigate-this/ATTRIBUTION.md).
 
+- [Jesus is the only way to Bridge the Gap](bridge-the-gap/README.md) — Lutheran Tract Mission (70398), six panels with illustrated Gospel explanation, prayer, original photographs and artist credits. [Attribution and rights](bridge-the-gap/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

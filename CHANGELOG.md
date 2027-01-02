@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Bridge the Gap (LTM 70398), all six panels, illustrated labels, original photographs, Scripture index and printed publisher and artist credits.
+
 - Added You Must! Investigate This, a six-panel Gospel tract adapted from William MacDonald, with faithful transcription, both original photographs, Scripture index and historical provenance.
 
 - Added Psalm 23 and The Lord’s Prayer Scripture card, both original photographs, faithful transcription, translation and provenance notes, and public-domain Scripture links.
