@@ -26,4 +26,8 @@ Gospel tracts for personal sharing and outreach.
 
 - [Is Jesus the only way?](is-jesus-the-only-way/README.md) — historical Tamworth Reformed Church leaflet, Peter Oram cartoon from *I Object* (1973), both originals and transcription. [Attribution and rights](is-jesus-the-only-way/ATTRIBUTION.md).
 
+- [Road ends at Cemetery](road-ends-at-cemetery/README.md) — W. E. Belch, Evangelical Tract Distributors, four-panel tract on mortality and eternal life, with both original photographs and historical provenance. [Attribution and rights](road-ends-at-cemetery/ATTRIBUTION.md).
+
+- [Heaven](heaven/README.md) — Evangelical Tract Distributors illustrated children's tract about forgiveness and trusting Jesus, with both original photographs and historical provenance. [Attribution and rights](heaven/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
