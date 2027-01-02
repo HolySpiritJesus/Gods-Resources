@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 2027-01-02
+
+- Added Luke 6:31 Scripture text card entry and provenance; source photographs retained privately pending rights clearance.
+- Established a consistent per-resource photographed-artefact archive workflow, keeping public images together with the transcription when rights permit.
+
 ## v1.0.0 — 2026-12-30
 
 - Established God's Resources, a public collection for God-centred ministry resources.
