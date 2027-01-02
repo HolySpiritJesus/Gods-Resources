@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added An Unsinkable Ship? — Titanic Boarding Pass, all four panels transcribed, three original photographs, publisher and author provenance, and historical context.
+
 - Added Spiritual Vision Test tract, eye-chart transcription, readable rendering, Scripture references and both original photographs.
 
 - Added Facing Life's Fears (©1987, A37) tract, faithful transcription, provenance, three original photographs and historical health-context note.

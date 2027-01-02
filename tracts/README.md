@@ -8,4 +8,6 @@ Gospel tracts for personal sharing and outreach.
 - [Facing Life's Fears](facing-lifes-fears/README.md) — 1987 American/Canadian Tract Society Gospel tract (A37), historical transcription with original photographs and a separate current health-context note. [Attribution and rights](facing-lifes-fears/ATTRIBUTION.md).
 - [Spiritual Vision Test](spiritual-vision-test/README.md) — His Word Media eye-chart-style Gospel tract, exact and readable transcription with original photographs. [Attribution and rights](spiritual-vision-test/ATTRIBUTION.md).
 
+- [An Unsinkable Ship? — Titanic Boarding Pass](an-unsinkable-ship/README.md) — The Herald of Hope evangelistic tract attributed to Vince Wall, with all three original photographs and historical context. [Attribution and rights](an-unsinkable-ship/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
