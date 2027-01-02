@@ -46,4 +46,16 @@ Gospel tracts for personal sharing and outreach.
 
 - [Do you believe in the Old Rugged Cross?](do-you-believe-in-the-old-rugged-cross/README.md) — Evangelical Tract Distributors, Raymond Leeson, source transcription, historical context and original photographs. [Attribution and rights](do-you-believe-in-the-old-rugged-cross/ATTRIBUTION.md).
 
+- [Will You Pass the Final Judgement](will-you-pass-the-final-judgement/README.md) — transcription, provenance and original photographs. [Attribution and rights](will-you-pass-the-final-judgement/ATTRIBUTION.md).
+
+- [A Hero from the Grave](a-hero-from-the-grave/README.md) — transcription, provenance and original photographs. [Attribution and rights](a-hero-from-the-grave/ATTRIBUTION.md).
+
+- [Welcome to the Northern Territory](welcome-to-the-northern-territory/README.md) — transcription, provenance and original photographs. [Attribution and rights](welcome-to-the-northern-territory/ATTRIBUTION.md).
+
+- [Welcome to Queensland](welcome-to-queensland/README.md) — transcription, provenance and original photographs. [Attribution and rights](welcome-to-queensland/ATTRIBUTION.md).
+
+- [Newcastle's Big Rescue](newcastles-big-rescue/README.md) — transcription, provenance and original photographs. [Attribution and rights](newcastles-big-rescue/ATTRIBUTION.md).
+
+- [Why doesn't the personal God clean up the mess man has made?](why-doesnt-the-personal-god-clean-up-the-mess/README.md) — transcription, provenance and original photographs. [Attribution and rights](why-doesnt-the-personal-god-clean-up-the-mess/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

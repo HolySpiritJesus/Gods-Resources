@@ -1,0 +1,2 @@
+f198d6973a1ccfc3b30b3c2776e2cba52d8704fc7ddf061ca8cabc5a988a9845  photos/side-a-original.jpg
+e1ea8385ec4b83e3794014ad0253efabb423efae44d4890dcd3f0e9bfdd310fa  photos/side-b-original.jpg
