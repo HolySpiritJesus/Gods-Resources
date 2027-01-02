@@ -14,4 +14,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [Jesus is the only way to Bridge the Gap](bridge-the-gap/README.md) — Lutheran Tract Mission (70398), six panels with illustrated Gospel explanation, prayer, original photographs and artist credits. [Attribution and rights](bridge-the-gap/ATTRIBUTION.md).
 
+- [Four Things God Wants You to Know](four-things-god-wants-you-to-know/README.md) — Good News Publishers 6M01, Scriptural Gospel message with historical Tamworth church stamp and both original photographs. [Attribution and rights](four-things-god-wants-you-to-know/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
