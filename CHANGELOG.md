@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added A Woman of God! (LTM 70189) tract, full reading-order transcription, publisher and photographer attribution, and three original photographs.
+
 - Added Galatians 5:13 Scripture text card, full source transcription, attribution and original front and back photographs.
 
 - Added Luke 6:31 Scripture text card entry and provenance; owner-authorised source photographs published as attributed documentation.
