@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Established Bookmarks with Discovery Group — Stories of Hope, a two-sided discipleship and Bible study resource. Complete transcription, two original photographs, twelve Gospel readings, metadata and provenance notes; cross-linked from Discipleship without duplication.
+
 - Established Children and family ministry, beginning with two Lutheran Tract Mission Christmas activity books: A Saviour Is Born — Junior Activity Book and The Birth of Jesus (37107). Four original photographs, activity-level transcription, structured metadata, publisher and creator attribution, and separate Bible-learning notes; motion-blurred details marked uncertain.
 
 - Established a geographically organised Church newsletters archive, beginning with LifeWay Lutheran Church Illawarra Local News, December 2026. Preserved the four-panel reading-order transcription, issue metadata, historical context, one original photograph and one privacy-redacted public photograph; private direct event contact details excluded.

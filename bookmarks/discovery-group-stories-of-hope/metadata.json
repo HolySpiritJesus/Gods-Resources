@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "resource_type": "bookmark",
+  "title": "Discovery Group — Stories of Hope",
+  "author": null,
+  "publisher": null,
+  "publication_date": null,
+  "language": "en",
+  "themes": [
+    "discipleship",
+    "Discovery Group",
+    "Bible study",
+    "Stories of Hope",
+    "prayer",
+    "evangelism",
+    "facilitation"
+  ],
+  "scripture_references_as_printed": [
+    "Mark 2:1-12",
+    "Luke 7:36-50",
+    "Luke 15:11-32",
+    "Luke 18:9-17",
+    "Luke 11:1-13",
+    "Luke 23:32-49",
+    "Luke 24:36-49",
+    "Mark 4:1-20",
+    "John 3:1-18",
+    "Luke 14:7-25",
+    "John 10:1-30",
+    "John 4:1-30, 39-42"
+  ],
+  "additional_reading": [
+    "Mark",
+    "John",
+    "Genesis"
+  ],
+  "discussion_questions": 10,
+  "printed_website": "www.7stories.me",
+  "website_status": "not verified",
+  "received_date": "2027-01-02",
+  "rights_status": "attributed third-party source; author and licence unverified",
+  "source": "owner-supplied photographs"
+}
