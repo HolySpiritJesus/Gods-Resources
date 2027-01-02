@@ -18,4 +18,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [A Living Hope](a-living-hope/README.md) — Good News Publishers 6T01, Romans 8 and John 11, historical Frenchs Forest church distribution label and photographer Paul Westel. [Attribution and rights](a-living-hope/ATTRIBUTION.md).
 
+- [Forgiveness is Freedom](forgiveness-is-freedom/README.md) — Lutheran Tract Mission (70496), adapted from Lauren Dungy's 2019 devotional, with full transcription, original photographs and pastoral context. [Attribution and rights](forgiveness-is-freedom/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

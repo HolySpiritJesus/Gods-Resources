@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Forgiveness is Freedom (LTM 70496), full transcription, original photographs, verified 2019 Lauren Dungy source and pastoral context.
+
 - Added A Living Hope (Good News Publishers 6T01), full four-panel transcription, photographer credit, original images, and historical Frenchs Forest distribution provenance.
 
 - Added Four Things God Wants You to Know (Good News Publishers 6M01), full four-panel transcription, historic Tamworth distribution stamp, both original photos and publisher provenance.
