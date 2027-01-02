@@ -24,6 +24,7 @@ These resources are intended for individuals, churches, ministries, chaplains, s
 - [Prayer](prayer/) — Prayer resources.
 - [Outreach](outreach/) — Materials for street ministry, churches and community outreach.
 - [Artwork](artwork/) — Original artwork, illustrations and designs.
+- [Church newsletters](newsletters/) — Historical church bulletins and newsletters, indexed by place, congregation and issue date.
 - [Other resources](other-resources/) — Other God-centred resources.
 
 The collection is being established; downloadable materials will appear here only once ready and cleared for publication.

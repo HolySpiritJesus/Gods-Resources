@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Established a geographically organised Church newsletters archive, beginning with LifeWay Lutheran Church Illawarra Local News, December 2026. Preserved the four-panel reading-order transcription, issue metadata, historical context, one original photograph and one privacy-redacted public photograph; private direct event contact details excluded.
+
 - Added two eight-page Mission-Edge booklets: Did Jesus Exist? (70622) and My Best Friend’s Sister Died Last Week (70623). Eight original photographs, complete reading-order transcriptions and separate historical/pastoral context; manuscript-dating clarification sourced to the Egypt Exploration Society.
 
 - Added Why Bother With Jesus?, LTM Mission-Edge tract with verified 2023 series provenance, complete readable transcription and two original photographs. Blurred small imprint fields marked uncertain.

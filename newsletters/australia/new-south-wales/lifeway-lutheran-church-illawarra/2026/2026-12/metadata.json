@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "resource_type": "church-newsletter",
+  "title": "Local News",
+  "publisher": "LifeWay Lutheran Church Illawarra",
+  "denomination": "Lutheran",
+  "country": "Australia",
+  "region": "New South Wales",
+  "localities": [
+    "Wollongong",
+    "Oak Flats"
+  ],
+  "issue_date": "2026-12",
+  "date_precision": "month",
+  "received_date": "2027-01-02",
+  "language": "en",
+  "theme": "Unboxing Christmas",
+  "topics": [
+    "Advent",
+    "Christmas",
+    "worship",
+    "daily Bible reading",
+    "prayer",
+    "discipleship",
+    "community ministry",
+    "Next Chapter Book Shop"
+  ],
+  "format": "four-panel printed newsletter",
+  "source": "owner-supplied photographs",
+  "publisher_site_as_printed": "https://lifeway.net.au/wollongong",
+  "public_rights_status": "attributed third-party source; no open licence asserted",
+  "public_photo_status": [
+    "outside spread redacted; original retained privately",
+    "inside spread preserved byte-for-byte"
+  ],
+  "historical": true
+}
