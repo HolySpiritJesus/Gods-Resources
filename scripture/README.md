@@ -7,4 +7,8 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 
 - [Psalm 23 and The Lord’s Prayer](psalm-23-and-the-lords-prayer/README.md) — double-sided Scripture and prayer card, faithfully transcribed with original photographs, translation notes and biblical context.
 
+- [God… cares for you — 1 Peter 5:7](1-peter-5-7-god-cares-for-you/README.md) — Lutheran Tract Mission Scripture card; full transcription, historical imprint and original photographs. [Attribution and rights](1-peter-5-7-god-cares-for-you/ATTRIBUTION.md).
+
+- [For the grace of God has appeared — Titus 2:11](titus-2-11-grace-of-god/README.md) — Lutheran Tract Mission Scripture card; full transcription, historical imprint and original photographs. [Attribution and rights](titus-2-11-grace-of-god/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

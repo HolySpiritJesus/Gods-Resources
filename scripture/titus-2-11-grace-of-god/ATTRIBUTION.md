@@ -1,0 +1,12 @@
+# Attribution and historical context
+
+- **Publisher:** Lutheran Tract Mission, as identified by the printed logo and imprint.
+- **Scripture:** Titus 2:11, New Revised Standard Version (NRSV), expressly identified.
+- **Artwork:** White luminous cross design on a blue background; designer uncredited.
+- **Date and product number:** Not visible or independently verified.
+
+[LLL Australia identifies LTM as its Christian outreach ministry](https://www.lll.org.au/your-impact/lutheran-tract-mission). The [Lutheran Church of Australia's tract-history article](https://www.lca.org.au/what-is-a-tract/) describes the origin of these resources and expansion to small cards and Scripture messages. The contact details are transcribed from the historical imprint; no claim is made that they remain current. Both cards have substantially identical publisher imprints, but the individually supplied front/back photos are preserved separately in upload order.
+
+## Rights and source
+
+Source card photographs supplied by Ben Zoljan on 2 January 2027. Third-party card design, photograph and Scripture translation remain subject to their respective rights. No new licence is asserted; owner-authorised attributed source documentation only. See the [licensing policy](../../LICENSING.md).

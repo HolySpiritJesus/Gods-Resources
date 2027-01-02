@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added 1 Peter 5:7 (God cares for you) and Titus 2:11 (grace of God, NRSV) Lutheran Tract Mission Scripture cards; four individually stored original photographs, transcription and attribution.
+
 - Added six tracts and one historic Navigators discipleship brochure, fourteen original photographs, reading-order transcriptions, and historical provenance; preserved Northern Territory and Queensland as distinct editions.
 
 - Added six separately archived Gospel tracts: Heart Trouble And Its Cure; I must tell you this!; Four things that God wants you to know (ETD edition); have me EXCUSED; Jehovah’s Witnesses and the Resurrection of Jesus Christ (6A140); Do you believe in the Old Rugged Cross? Included 26 panels, 12 original photographs, reading-order transcription and historical provenance.
