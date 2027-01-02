@@ -16,4 +16,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [Four Things God Wants You to Know](four-things-god-wants-you-to-know/README.md) — Good News Publishers 6M01, Scriptural Gospel message with historical Tamworth church stamp and both original photographs. [Attribution and rights](four-things-god-wants-you-to-know/ATTRIBUTION.md).
 
+- [A Living Hope](a-living-hope/README.md) — Good News Publishers 6T01, Romans 8 and John 11, historical Frenchs Forest church distribution label and photographer Paul Westel. [Attribution and rights](a-living-hope/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

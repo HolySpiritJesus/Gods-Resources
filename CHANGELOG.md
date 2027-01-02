@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added A Living Hope (Good News Publishers 6T01), full four-panel transcription, photographer credit, original images, and historical Frenchs Forest distribution provenance.
+
 - Added Four Things God Wants You to Know (Good News Publishers 6M01), full four-panel transcription, historic Tamworth distribution stamp, both original photos and publisher provenance.
 
 - Added Bridge the Gap (LTM 70398), all six panels, illustrated labels, original photographs, Scripture index and printed publisher and artist credits.
