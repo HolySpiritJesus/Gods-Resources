@@ -64,4 +64,6 @@ Gospel tracts for personal sharing and outreach.
 - [Why Easter?](why-easter/README.md) — LTM Mission-Edge 39181; four panels, original photographs and biblical context.
 - [How Green Is the Bible?](how-green-is-the-bible/README.md) — LTM Mission-Edge 70618; four panels, creation stewardship, original photographs and attribution.
 
+- [Why Bother With Jesus?](why-bother-with-jesus/README.md) — LTM Mission-Edge tract, matching design independently documented in 2023; four panels, original photographs and historical provenance.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

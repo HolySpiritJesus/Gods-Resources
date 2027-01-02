@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Why Bother With Jesus?, LTM Mission-Edge tract with verified 2023 series provenance, complete readable transcription and two original photographs. Blurred small imprint fields marked uncertain.
+
 - Added Know Yourself First, unattributed spiritual self-reflection handout, under Other resources. Preserved the original single photographed side with source uncertainty and separate biblical context.
 
 - Added Why Easter? (39181), How Green Is the Bible? (70618), and a distinct Colossians 3:15 NIV card (50268; Jade Taylor and Joyce Schilling). Six original photographs, reading-order transcription, publisher attribution and context preserved.
