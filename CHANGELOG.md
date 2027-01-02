@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added The Romans map to Heaven (Evangelical Tract Distributors) and The Road of No Return (Good News Publishers 3P01), twelve panels across two separate resources, full transcriptions, historic provenance and four original photographs.
+
 - Added two separate Evangelical Tract Distributors tracts, Road ends at Cemetery (W. E. Belch) and Heaven (uncredited), complete reading-order transcriptions, publisher provenance and all four original photographs.
 
 - Added Is Jesus the only way?, historic Tamworth Reformed Church leaflet, both photographs, full transcription, verified source artwork and historical provenance.

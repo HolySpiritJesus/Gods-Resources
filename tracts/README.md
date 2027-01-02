@@ -30,4 +30,8 @@ Gospel tracts for personal sharing and outreach.
 
 - [Heaven](heaven/README.md) — Evangelical Tract Distributors illustrated children's tract about forgiveness and trusting Jesus, with both original photographs and historical provenance. [Attribution and rights](heaven/ATTRIBUTION.md).
 
+- [The Romans map to Heaven](the-romans-map-to-heaven/README.md) — Evangelical Tract Distributors, Romans Road Gospel tract, all four panels and both original photographs. [Attribution and rights](the-romans-map-to-heaven/ATTRIBUTION.md).
+
+- [The Road of No Return](the-road-of-no-return/README.md) — Good News Publishers 3P01, eight-panel testimony of Diane Patmont with her 1963 letter, historical Armidale book centre stamp and both original photographs. [Attribution and rights](the-road-of-no-return/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
