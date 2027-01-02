@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Galatians 5:13 Scripture text card, full source transcription, attribution and original front and back photographs.
+
 - Added Luke 6:31 Scripture text card entry and provenance; owner-authorised source photographs published as attributed documentation.
 - Established a consistent per-resource photographed-artefact archive workflow, keeping owner-authorised, review-ready source photos with the transcription, separate from any open licence for original repository materials.
 
