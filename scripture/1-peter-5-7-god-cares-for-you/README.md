@@ -1,8 +1,10 @@
 # God… cares for you — 1 Peter 5:7
 
-Lutheran Tract Mission Scripture card. Faithful transcription from both photographs.
+Lutheran Tract Mission Scripture card. Faithful transcription from the initial front and back photographs; subsequent matching-design views also archived.
 
-[Front](photos/front-original.jpg) · [Back](photos/back-original.jpg) · [Attribution](ATTRIBUTION.md)
+[Front](photos/front-original.jpg) · [Back](photos/back-original.jpg) · [Attribution](ATTRIBUTION.md) · [Alternate front](photos/front-alternate-original.jpg) · [Alternate back](photos/back-alternate-original.jpg)
+
+Archive version: v1.0.1
 
 ## Front
 

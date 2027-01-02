@@ -10,3 +10,5 @@
 ## Rights and source
 
 Source card photographs supplied by Ben Zoljan on 2 January 2027. Third-party card design, photograph and Scripture translation remain subject to their respective rights. No new licence is asserted; owner-authorised attributed source documentation only. See the [licensing policy](../../LICENSING.md).
+
+Two additional photographs received on 2 January 2027 show the same printed design and imprint. They are kept as alternate views, without implying the same physical copy or creating a duplicate title. The original views and transcription are retained.

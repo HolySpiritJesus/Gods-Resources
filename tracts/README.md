@@ -58,4 +58,7 @@ Gospel tracts for personal sharing and outreach.
 
 - [Why doesn't the personal God clean up the mess man has made?](why-doesnt-the-personal-god-clean-up-the-mess/README.md) — transcription, provenance and original photographs. [Attribution and rights](why-doesnt-the-personal-god-clean-up-the-mess/ATTRIBUTION.md).
 
+- [Has Science Replaced Faith?](has-science-replaced-faith/README.md) — Lutheran Tract Mission Mission-Edge 70627; four panels, original photographs, historical context and attribution.
+- [God Is Dead?](god-is-dead/README.md) — Lutheran Tract Mission Mission-Edge 70615; six panels, original photographs and historical context.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

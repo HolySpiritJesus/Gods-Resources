@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added two LTM Mission-Edge tracts, Has Science Replaced Faith? (70627) and God Is Dead? (70615), and alternate original views for existing Titus 2:11 and 1 Peter 5:7 cards. Eight new original photographs preserved without duplicate card records.
+
 - Added six distinct Lutheran Tract Mission Scripture cards: Romans 6:23 (two different printed editions), Psalm 103:8, Colossians 3:15, Romans 10:9 and John 6:37. All twelve original photographs, transcriptions, attribution and biblical context preserved.
 
 - Added four Lutheran Tract Mission Scripture cards (Isaiah 40:31a, Galatians 6:2, Jeremiah 29:11 and Psalm 42:1) and the Jesus Loves You encouragement card, with ten original photographs, transcriptions, publisher attribution and biblical context.

@@ -1,2 +1,4 @@
 71cd14e8ff0815b974b3ee8e006b1d37b3ee490ec1f14544f4b2780fc2eedf3c  photos/front-original.jpg
 8eefda84ecff4007ef0652236d627a4f913b5cc58b69bf8699da2faead631d17  photos/back-original.jpg
+73dc571b6e49debbb64d50d9e0b16ae34633e657c9f5ae1ba501656af3f45054  photos/front-alternate-original.jpg
+85980f25719d866c2b70a009a6aaf886773322eac18c6bfdec431e6cfe693fb0  photos/back-alternate-original.jpg
