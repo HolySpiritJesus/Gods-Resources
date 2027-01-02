@@ -24,6 +24,7 @@ These resources are intended for individuals, churches, ministries, chaplains, s
 - [Prayer](prayer/) — Prayer resources.
 - [Outreach](outreach/) — Materials for street ministry, churches and community outreach.
 - [Artwork](artwork/) — Original artwork, illustrations and designs.
+- [Children and family ministry](children-and-family/) — Christian activity books, teaching and family discipleship resources.
 - [Church newsletters](newsletters/) — Historical church bulletins and newsletters, indexed by place, congregation and issue date.
 - [Other resources](other-resources/) — Other God-centred resources.
 

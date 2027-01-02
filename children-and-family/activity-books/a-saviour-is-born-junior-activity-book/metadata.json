@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "resource_type": "children-activity-book",
+  "title": "A Saviour Is Born — Junior Activity Book",
+  "publisher": "Lutheran Tract Mission",
+  "illustrator": "Jason Staben",
+  "activities_credit": "Sonya Staben",
+  "publication_number": null,
+  "publication_date": null,
+  "country": "Australia",
+  "language": "en",
+  "audience": "junior children",
+  "theme": [
+    "Christmas",
+    "birth of Jesus",
+    "discipleship"
+  ],
+  "scripture_references_as_printed": [
+    "Isaiah 7:14",
+    "Luke 2:14 (blurred reference)",
+    "John 3:16"
+  ],
+  "activities": [
+    "maze",
+    "dot-to-dot",
+    "multiple-choice word puzzle",
+    "word-shape puzzle",
+    "odd-one-out",
+    "nativity drawing",
+    "colour-coded Scripture puzzle",
+    "prayer"
+  ],
+  "panel_count": 6,
+  "received_date": "2027-01-02",
+  "source": "owner-supplied photographs",
+  "transcription_status": "partial on motion-blurred side B; all clearly readable content recorded",
+  "rights_status": "attributed third-party source; no open licence asserted"
+}

@@ -1,0 +1,2 @@
+740ac70927240e7b9c02e49009e1d2b7a6d7252bc3c862853a0d6708e76635fc  photos/side-a-original.jpg
+674aba0c7df71f4ed249768bcbed29a2bb8012faa476f65e06592413b8eae7e8  photos/side-b-original.jpg

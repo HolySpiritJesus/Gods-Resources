@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "resource_type": "children-activity-book",
+  "title": "The Birth of Jesus — Activity Book",
+  "publisher": "Lutheran Tract Mission",
+  "illustrator": "Jason Staben",
+  "activities_credit": "Sonya Staben",
+  "publication_number": "37107",
+  "publication_date": null,
+  "country": "Australia",
+  "language": "en",
+  "audience": "children",
+  "theme": [
+    "Christmas",
+    "birth of Jesus",
+    "discipleship"
+  ],
+  "scripture_references_as_printed": [
+    "Luke 1:37 (NIRV)"
+  ],
+  "activities": [
+    "maze",
+    "spot-the-difference",
+    "word grid",
+    "number cipher",
+    "prayer"
+  ],
+  "panel_count": 4,
+  "received_date": "2027-01-02",
+  "source": "owner-supplied photographs",
+  "transcription_status": "readable text and puzzle structure transcribed",
+  "rights_status": "attributed third-party source; no open licence asserted"
+}

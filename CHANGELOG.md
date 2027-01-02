@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Established Children and family ministry, beginning with two Lutheran Tract Mission Christmas activity books: A Saviour Is Born — Junior Activity Book and The Birth of Jesus (37107). Four original photographs, activity-level transcription, structured metadata, publisher and creator attribution, and separate Bible-learning notes; motion-blurred details marked uncertain.
+
 - Established a geographically organised Church newsletters archive, beginning with LifeWay Lutheran Church Illawarra Local News, December 2026. Preserved the four-panel reading-order transcription, issue metadata, historical context, one original photograph and one privacy-redacted public photograph; private direct event contact details excluded.
 
 - Added two eight-page Mission-Edge booklets: Did Jesus Exist? (70622) and My Best Friend’s Sister Died Last Week (70623). Eight original photographs, complete reading-order transcriptions and separate historical/pastoral context; manuscript-dating clarification sourced to the Egypt Exploration Society.
