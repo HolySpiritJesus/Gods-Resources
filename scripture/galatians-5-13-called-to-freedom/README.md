@@ -35,7 +35,8 @@ The original front depicts colourful illustrated people holding hands. The rever
 
 ## Formats
 
-- Version: v1.0.0
+- Version: v1.0.1
 - Language: English
-- Both original uploaded JPEGs are provided as individual files, without resizing or cropping.
+- Four uploaded JPEGs (two original views and two subsequent views of the same card design) are provided individually, without resizing or cropping.
+- [Alternate front photograph](photos/front-alternate-original.jpg) · [Alternate back photograph](photos/back-alternate-original.jpg)
 - [Source photographs](photos/README.md) · [SHA-256 checksums](SHA256SUMS.txt) · [Attribution and rights](ATTRIBUTION.md) · [Version history](CHANGELOG.md)

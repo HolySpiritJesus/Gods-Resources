@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Psalm 69:1,13 (Save me God!, CEV) and Philippians 1:3 (I thank my God, NIV) Lutheran Tract Mission cards; archived two alternate photographs for existing Galatians 5:13 card without duplicate index entry. Six original photographs preserved.
+
 - Added 1 Peter 5:7 (God cares for you) and Titus 2:11 (grace of God, NRSV) Lutheran Tract Mission Scripture cards; four individually stored original photographs, transcription and attribution.
 
 - Added six tracts and one historic Navigators discipleship brochure, fourteen original photographs, reading-order transcriptions, and historical provenance; preserved Northern Territory and Queensland as distinct editions.

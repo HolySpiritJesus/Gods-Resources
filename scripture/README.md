@@ -11,4 +11,7 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 
 - [For the grace of God has appeared — Titus 2:11](titus-2-11-grace-of-god/README.md) — Lutheran Tract Mission Scripture card; full transcription, historical imprint and original photographs. [Attribution and rights](titus-2-11-grace-of-god/ATTRIBUTION.md).
 
+- [Save me God! — Psalm 69:1,13](psalm-69-1-13-save-me-god/README.md) — Lutheran Tract Mission CEV Scripture card; transcription, provenance and original photographs.
+- [I thank my God every time I remember you — Philippians 1:3](philippians-1-3-i-thank-my-god/README.md) — Lutheran Tract Mission NIV Scripture card; transcription, provenance and original photographs.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
