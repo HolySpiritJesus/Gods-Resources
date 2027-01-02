@@ -17,6 +17,7 @@ Place a resource in one primary category, with a stable folder name. Cross-link 
 - `CHANGELOG.md` — version history
 - `<resource>_vX.Y.Z.pdf` — approved printable edition, if applicable
 - Editable source, accessibility and translation files where available and licensed for distribution
+- `photos/` — for photographed artefacts, keep the front, back and any other supplied views together with their corresponding transcription. Use descriptive names such as `front.jpg`, `back.jpg`, and `page-01.jpg`. Retain original uploads privately at their full resolution. Only publish copies after rights and privacy clearance. Rotate, crop or resize copies only if the full artefact and all text remain clearly legible; strip sensitive metadata and document modifications. When clearance is pending, keep photos and any uncleared transcription outside public Git history, and record the pending status in `ATTRIBUTION.md`.
 
 Version each resource independently, using `vMAJOR.MINOR.PATCH`. Keep approved releases immutable; release updates with a new version number. Maintain the root changelog for repository-wide changes. Do not commit pending or private material, even to a publicly visible draft branch.
 
