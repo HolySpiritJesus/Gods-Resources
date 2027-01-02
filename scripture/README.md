@@ -34,4 +34,6 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 - [Jesus is Lord — Romans 10:9](romans-10-9-jesus-is-lord/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
 - [Whoever comes to me — John 6:37](john-6-37-whoever-comes-to-me/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
 
+- [Let the peace of Christ rule in your hearts — Colossians 3:15 (50268)](colossians-3-15-peace-of-christ-50268/README.md) — distinct NIV Scripture card, design Jade Taylor, photo Joyce Schilling, both original photographs.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.

@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added Why Easter? (39181), How Green Is the Bible? (70618), and a distinct Colossians 3:15 NIV card (50268; Jade Taylor and Joyce Schilling). Six original photographs, reading-order transcription, publisher attribution and context preserved.
+
 - Added two LTM Mission-Edge tracts, Has Science Replaced Faith? (70627) and God Is Dead? (70615), and alternate original views for existing Titus 2:11 and 1 Peter 5:7 cards. Eight new original photographs preserved without duplicate card records.
 
 - Added six distinct Lutheran Tract Mission Scripture cards: Romans 6:23 (two different printed editions), Psalm 103:8, Colossians 3:15, Romans 10:9 and John 6:37. All twelve original photographs, transcriptions, attribution and biblical context preserved.

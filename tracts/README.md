@@ -61,4 +61,7 @@ Gospel tracts for personal sharing and outreach.
 - [Has Science Replaced Faith?](has-science-replaced-faith/README.md) — Lutheran Tract Mission Mission-Edge 70627; four panels, original photographs, historical context and attribution.
 - [God Is Dead?](god-is-dead/README.md) — Lutheran Tract Mission Mission-Edge 70615; six panels, original photographs and historical context.
 
+- [Why Easter?](why-easter/README.md) — LTM Mission-Edge 39181; four panels, original photographs and biblical context.
+- [How Green Is the Bible?](how-green-is-the-bible/README.md) — LTM Mission-Edge 70618; four panels, creation stewardship, original photographs and attribution.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
