@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added four Lutheran Tract Mission Scripture cards (Isaiah 40:31a, Galatians 6:2, Jeremiah 29:11 and Psalm 42:1) and the Jesus Loves You encouragement card, with ten original photographs, transcriptions, publisher attribution and biblical context.
+
 - Added six distinct Lutheran Tract Mission Scripture cards: John 11:25, 2 Corinthians 4:14, 1 Corinthians 15:20, 1 Peter 1:3b, Matthew 11:28 and Romans 3:24b. All twelve original photographs, transcriptions, biblical context and attribution preserved.
 
 - Added Psalm 69:1,13 (Save me God!, CEV) and Philippians 1:3 (I thank my God, NIV) Lutheran Tract Mission cards; archived two alternate photographs for existing Galatians 5:13 card without duplicate index entry. Six original photographs preserved.

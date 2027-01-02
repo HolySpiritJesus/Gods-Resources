@@ -21,4 +21,10 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 - [Come to me — Matthew 11:28](matthew-11-28-come-to-me/README.md) — Lutheran Tract Mission Scripture card; New International Version (NIV), transcription, original photographs and provenance.
 - [Set free from our sins — Romans 3:24b](romans-3-24-set-free/README.md) — Lutheran Tract Mission Scripture card; Contemporary English Version (CEV), transcription, original photographs and provenance.
 
+- [Hope — Isaiah 40:31a](isaiah-40-31-hope/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [Jesus Loves You.](jesus-loves-you/README.md) — Lutheran Tract Mission Christian encouragement card; transcription, original photographs and provenance.
+- [Bear one another’s burdens — Galatians 6:2](galatians-6-2-bear-one-anothers-burdens/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [I know the plans I have for you — Jeremiah 29:11](jeremiah-29-11-i-know-the-plans/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+- [As a deer — Psalm 42:1](psalm-42-1-as-a-deer/README.md) — Lutheran Tract Mission Scripture card; transcription, original photographs and provenance.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
