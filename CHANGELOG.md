@@ -2,6 +2,8 @@
 
 ## Unreleased — 2027-01-02
 
+- Added There is still nothing better than the old, old story (Gospel Campaigners, Sydney Tract No. 3), original photographs, full transcription and historical provenance.
+
 - Added What Is Christianity? (Roy B. Zuck, ATS ©2002), full four-panel transcription, original photographs, ISBN and author/publisher provenance.
 
 - Added Forgiveness is Freedom (LTM 70496), full transcription, original photographs, verified 2019 Lauren Dungy source and pastoral context.

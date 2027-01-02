@@ -22,4 +22,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [What Is Christianity?](what-is-christianity/README.md) — Dr. Roy B. Zuck, American Tract Society ©2002 (21162), complete transcription, both originals, bibliographic and historical context. [Attribution and rights](what-is-christianity/ATTRIBUTION.md).
 
+- [There is still nothing better than the old, old story](the-old-old-story/README.md) — historical Gospel Campaigners, Sydney Tract No. 3, full transcription, original photographs and provenance. [Attribution and rights](the-old-old-story/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
