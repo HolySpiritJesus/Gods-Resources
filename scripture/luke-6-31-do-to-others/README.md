@@ -2,23 +2,31 @@
 
 A Scripture text card encouraging us to treat others as we would like to be treated.
 
-## Front — transcription
+## Front — exact transcription
 
-> Do to others as you would have them do to you.
->
-> Luke 6:31
+Do to  
+others as  
+you would  
+have them  
+do to you.
 
-The wording on the card is identical to Luke 6:31 in the public-domain [Berean Standard Bible](https://ebible.org/engbsb/LUK06.htm). The card itself does not name a translation.
+Luke 6:31
 
-## Reverse — publisher details printed on the card
+[Original front photograph](photos/front-original.jpg)
 
-- Publisher: Lutheran Tract Mission (LTM)
-- Telephone: 08 8360 7200
-- Fax: 08 8267 1722
-- Address: 175 Archer Street, North Adelaide, SA 5006
-- Email: tracts@lll.org.au
+The wording is identical to Luke 6:31 in the public-domain [Berean Standard Bible](https://ebible.org/engbsb/LUK06.htm). The card itself does not name a translation.
 
-These are historical details recorded from the card, not verified current contacts. For present resources, see [Lutheran Tract Mission](https://www.ltm.org.au/).
+## Back — exact transcription
+
+For tract supplies contact  
+Lutheran Tract Mission  
+Phone: 08 8360 7200  Fax: 08 8267 1722  
+175 Archer Street, North Adelaide, SA 5006  
+email: tracts@lll.org.au
+
+[Original back photograph](photos/back-original.jpg)
+
+The reverse also features a stylised LTM logo. Contact details are transcribed as printed, not verified as current. For current resources, see [Lutheran Tract Mission](https://www.ltm.org.au/).
 
 ## World English Bible, British Edition
 
@@ -28,8 +36,8 @@ These are historical details recorded from the card, not verified current contac
 
 ## Formats
 
-- Version: v1.0.0 (text and catalogue entry)
+- Version: v1.1.0 (transcription and source photographs)
 - Language: English
 - Original card: front depicts two penguins; reverse identifies LTM.
-- Source photographs: both original JPEGs and the full line-by-line transcription are retained in a private archival folder. Photo republication is pending rights clearance; no images are included in the public Git history.
-- [Attribution and rights](ATTRIBUTION.md) · [Version history](CHANGELOG.md)
+- Both original uploaded JPEGs are provided uncompressed as individual files, without resizing or cropping.
+- [Source photographs and details](photos/README.md) · [SHA-256 checksums](SHA256SUMS.txt) · [Attribution and rights](ATTRIBUTION.md) · [Version history](CHANGELOG.md)

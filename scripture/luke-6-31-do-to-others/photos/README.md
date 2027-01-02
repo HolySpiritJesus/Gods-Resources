@@ -1,5 +1,6 @@
 # Source photographs
 
-The front and back original JPEG photographs are retained at full uploaded resolution in the contributor's private archive. They are not stored in the public repository because permission to reproduce the printed card imagery and logo has not been verified.
+- [Front](front-original.jpg) — 1440 × 1080, original orientation; 422,553 bytes.
+- [Back](back-original.jpg) — 1080 × 1440; 314,307 bytes.
 
-When rights are cleared, place approved readable copies here as `front.jpg` and `back.jpg`; identify any rotation, cropping or resizing in `../ATTRIBUTION.md` and retain the unchanged originals privately.
+Both JPEGs are byte-identical to the supplied originals, with no resizing, cropping or conversion. Reviewed for embedded EXIF metadata; none was present. Included as attributed source documentation at the repository owner's direction. The original printed card and photographs are not licensed under CC0. See [attribution and rights](../ATTRIBUTION.md) and [checksums](../SHA256SUMS.txt).
