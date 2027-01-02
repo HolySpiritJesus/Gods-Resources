@@ -24,4 +24,6 @@ Gospel tracts for personal sharing and outreach.
 
 - [There is still nothing better than the old, old story](the-old-old-story/README.md) — historical Gospel Campaigners, Sydney Tract No. 3, full transcription, original photographs and provenance. [Attribution and rights](the-old-old-story/ATTRIBUTION.md).
 
+- [Is Jesus the only way?](is-jesus-the-only-way/README.md) — historical Tamworth Reformed Church leaflet, Peter Oram cartoon from *I Object* (1973), both originals and transcription. [Attribution and rights](is-jesus-the-only-way/ATTRIBUTION.md).
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
