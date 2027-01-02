@@ -1,0 +1,2 @@
+832bb8a9bc895c4580e383e5a7294c0545b40cf38622d0ab561fc128de5f6598  photos/front-original.jpg
+676271e50d93146a8a4a6658a566f7c4da29e03a14fdce2cabd9cc28a33b6e6d  photos/back-original.jpg

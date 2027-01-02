@@ -14,4 +14,11 @@ Scripture-based resources, using public-domain Bible translations wherever possi
 - [Save me God! — Psalm 69:1,13](psalm-69-1-13-save-me-god/README.md) — Lutheran Tract Mission CEV Scripture card; transcription, provenance and original photographs.
 - [I thank my God every time I remember you — Philippians 1:3](philippians-1-3-i-thank-my-god/README.md) — Lutheran Tract Mission NIV Scripture card; transcription, provenance and original photographs.
 
+- [I am the resurrection and the life — John 11:25](john-11-25-resurrection-and-the-life/README.md) — Lutheran Tract Mission Scripture card; New Revised Standard Version (NRSV), transcription, original photographs and provenance.
+- [Raised with Jesus — 2 Corinthians 4:14](2-corinthians-4-14-raised-with-jesus/README.md) — Lutheran Tract Mission Scripture card; New International Version (NIV), transcription, original photographs and provenance.
+- [Christ has been raised — 1 Corinthians 15:20](1-corinthians-15-20-christ-has-been-raised/README.md) — Lutheran Tract Mission Scripture card; Today's English Version (TEV), transcription, original photographs and provenance.
+- [A living hope — 1 Peter 1:3b](1-peter-1-3-living-hope/README.md) — Lutheran Tract Mission Scripture card; New Revised Standard Version (NRSV), transcription, original photographs and provenance.
+- [Come to me — Matthew 11:28](matthew-11-28-come-to-me/README.md) — Lutheran Tract Mission Scripture card; New International Version (NIV), transcription, original photographs and provenance.
+- [Set free from our sins — Romans 3:24b](romans-3-24-set-free/README.md) — Lutheran Tract Mission Scripture card; Contemporary English Version (CEV), transcription, original photographs and provenance.
+
 See the [licensing policy](../LICENSING.md) before reproducing any resource.
